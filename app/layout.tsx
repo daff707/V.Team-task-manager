@@ -7,7 +7,7 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'TaskFlow - Team Task Manager',
+  title: 'TaskMinder - Team Task Manager',
   description: 'A full-stack task management solution with role-based access, team collaboration, and powerful reporting features.',
   generator: 'v0.app',
   icons: {

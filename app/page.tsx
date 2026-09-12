@@ -21,33 +21,33 @@ import {
 const features = [
   {
     icon: FolderKanban,
-    title: 'Project Management',
-    description: 'Create and manage multiple projects with custom colors and descriptions.'
+    title: 'Portfolio Planning',
+    description: 'Organize strategic initiatives, track execution health, and align programs across business units.'
   },
   {
     icon: CheckSquare,
-    title: 'Task Tracking',
-    description: 'Track tasks with status, priority, due dates, and detailed descriptions.'
+    title: 'Execution Tracking',
+    description: 'Monitor delivery velocity, blockages, recent changes, and task health across every active initiative.'
   },
   {
     icon: Users,
-    title: 'Team Collaboration',
-    description: 'Invite team members, assign tasks, and manage roles effectively.'
+    title: 'Workforce Visibility',
+    description: 'See team capacity, manager coverage, and workload distribution to reduce risk before delivery slips.'
   },
   {
     icon: Shield,
-    title: 'Role-Based Access',
-    description: 'Control permissions with admin and member roles for secure collaboration.'
+    title: 'Governance Controls',
+    description: 'Support secure collaboration with admin permissions, project-level access, and operational oversight.'
   },
   {
     icon: MessageSquare,
-    title: 'Comments & Reactions',
-    description: 'Add comments to tasks with emoji reactions for quick feedback.'
+    title: 'Team Coordination',
+    description: 'Capture decisions, feedback, and approvals in context with comments and lightweight team reactions.'
   },
   {
     icon: Download,
-    title: 'Export Reports',
-    description: 'Export project tasks and activity to CSV or PDF for reporting.'
+    title: 'Board-Ready Reporting',
+    description: 'Export project intelligence to CSV or PDF for leadership reviews, audits, and stakeholder updates.'
   }
 ]
 
@@ -70,7 +70,7 @@ export default function HomePage() {
             <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center">
               <ClipboardList className="w-5 h-5 text-primary-foreground" />
             </div>
-            <span className="text-lg font-bold text-foreground">TaskFlow</span>
+            <span className="text-lg font-bold text-foreground">TaskMinder</span>
           </Link>
           
           <div className="flex items-center gap-3">
@@ -86,36 +86,35 @@ export default function HomePage() {
       
       {/* Hero */}
       <section className="pt-32 pb-20 px-4">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
             <Zap className="w-4 h-4" />
-            Team Task Management Made Simple
+            Enterprise Portfolio Operations Suite
           </div>
           
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6 text-balance">
-            Manage Projects & Tasks with Your Team
+            Turn project execution into a clear operating system
           </h1>
           
-          <p className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto text-pretty">
-            A full-stack task management solution with role-based access, real-time collaboration, 
-            activity tracking, and powerful reporting features.
+          <p className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-3xl mx-auto text-pretty">
+            Coordinate multi-team delivery, track employee capacity, surface at-risk work early, and keep leadership aligned with an intelligent task and project workspace built for scale.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/signup">
               <Button size="lg" className="px-8">
-                Start Free <ArrowRight className="w-4 h-4 ml-2" />
+                Launch Workspace <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
             </Link>
             <Link href="/login">
               <Button variant="outline" size="lg" className="px-8">
-                Sign in to Demo
+                Explore Demo
               </Button>
             </Link>
           </div>
           
           <p className="mt-4 text-sm text-muted-foreground">
-            Demo accounts available - no signup required
+            Includes enterprise-style demo accounts, employee data, and strategic portfolio insights.
           </p>
         </div>
       </section>
@@ -190,20 +189,20 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             <div>
-              <p className="text-4xl font-bold text-primary mb-2">5+</p>
-              <p className="text-muted-foreground">Demo Projects</p>
-            </div>
-            <div>
-              <p className="text-4xl font-bold text-primary mb-2">15+</p>
-              <p className="text-muted-foreground">Sample Tasks</p>
-            </div>
-            <div>
               <p className="text-4xl font-bold text-primary mb-2">6</p>
-              <p className="text-muted-foreground">Team Members</p>
+              <p className="text-muted-foreground">Active portfolios</p>
             </div>
             <div>
-              <p className="text-4xl font-bold text-primary mb-2">100%</p>
-              <p className="text-muted-foreground">Functional</p>
+              <p className="text-4xl font-bold text-primary mb-2">20+</p>
+              <p className="text-muted-foreground">Program tasks</p>
+            </div>
+            <div>
+              <p className="text-4xl font-bold text-primary mb-2">12</p>
+              <p className="text-muted-foreground">Employee profiles</p>
+            </div>
+            <div>
+              <p className="text-4xl font-bold text-primary mb-2">94%</p>
+              <p className="text-muted-foreground">Delivery readiness</p>
             </div>
           </div>
         </div>
@@ -216,7 +215,7 @@ export default function HomePage() {
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
               <ClipboardList className="w-4 h-4 text-primary-foreground" />
             </div>
-            <span className="font-semibold text-foreground">TaskFlow</span>
+            <span className="font-semibold text-foreground">TaskMinder</span>
           </div>
           <p className="text-sm text-muted-foreground">
             Built for the Full-Stack Assignment - Team Task Manager

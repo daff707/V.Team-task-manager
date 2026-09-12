@@ -10,6 +10,14 @@ export interface User {
   role: 'admin' | 'member'
   avatar: string
   joinedAt: string
+  department: 'Engineering' | 'Product' | 'Design' | 'Operations' | 'Finance' | 'Security' | 'People'
+  title: string
+  location: string
+  managerId: string | null
+  status: 'active' | 'away' | 'pending'
+  performance: number
+  utilization: number
+  skills: string[]
 }
 
 export interface TeamMember {
@@ -75,7 +83,15 @@ const demoUsers: User[] = [
     password: 'password123',
     role: 'admin',
     avatar: 'JA',
-    joinedAt: '2024-01-15T10:00:00Z'
+    joinedAt: '2024-01-15T10:00:00Z',
+    department: 'Engineering',
+    title: 'VP of Product Engineering',
+    location: 'New York, US',
+    managerId: null,
+    status: 'active',
+    performance: 96,
+    utilization: 82,
+    skills: ['strategy', 'platform', 'delivery']
   },
   {
     id: 'user-2',
@@ -84,7 +100,15 @@ const demoUsers: User[] = [
     password: 'password123',
     role: 'member',
     avatar: 'SM',
-    joinedAt: '2024-01-20T10:00:00Z'
+    joinedAt: '2024-01-20T10:00:00Z',
+    department: 'Design',
+    title: 'Senior Product Designer',
+    location: 'Chicago, US',
+    managerId: 'user-1',
+    status: 'active',
+    performance: 94,
+    utilization: 76,
+    skills: ['ux research', 'design systems', 'prototyping']
   },
   {
     id: 'user-3',
@@ -93,7 +117,15 @@ const demoUsers: User[] = [
     password: 'password123',
     role: 'member',
     avatar: 'MC',
-    joinedAt: '2024-02-01T10:00:00Z'
+    joinedAt: '2024-02-01T10:00:00Z',
+    department: 'Engineering',
+    title: 'Full-Stack Engineer',
+    location: 'Singapore',
+    managerId: 'user-1',
+    status: 'active',
+    performance: 91,
+    utilization: 88,
+    skills: ['next.js', 'backend', 'apis']
   },
   {
     id: 'user-4',
@@ -102,7 +134,15 @@ const demoUsers: User[] = [
     password: 'password123',
     role: 'admin',
     avatar: 'ED',
-    joinedAt: '2024-02-10T10:00:00Z'
+    joinedAt: '2024-02-10T10:00:00Z',
+    department: 'Operations',
+    title: 'Director of Operations',
+    location: 'London, UK',
+    managerId: null,
+    status: 'active',
+    performance: 97,
+    utilization: 79,
+    skills: ['program management', 'risk', 'governance']
   },
   {
     id: 'user-5',
@@ -111,7 +151,15 @@ const demoUsers: User[] = [
     password: 'password123',
     role: 'member',
     avatar: 'DW',
-    joinedAt: '2024-02-15T10:00:00Z'
+    joinedAt: '2024-02-15T10:00:00Z',
+    department: 'Security',
+    title: 'Security Engineer',
+    location: 'Austin, US',
+    managerId: 'user-4',
+    status: 'away',
+    performance: 89,
+    utilization: 68,
+    skills: ['security audits', 'iam', 'incident response']
   },
   {
     id: 'user-6',
@@ -120,7 +168,117 @@ const demoUsers: User[] = [
     password: 'password123',
     role: 'member',
     avatar: 'LT',
-    joinedAt: '2024-03-01T10:00:00Z'
+    joinedAt: '2024-03-01T10:00:00Z',
+    department: 'Product',
+    title: 'Product Manager',
+    location: 'Toronto, CA',
+    managerId: 'user-1',
+    status: 'active',
+    performance: 93,
+    utilization: 85,
+    skills: ['roadmaps', 'stakeholder management', 'analytics']
+  },
+  {
+    id: 'user-7',
+    name: 'Priya Nair',
+    email: 'priya@company.com',
+    password: 'password123',
+    role: 'member',
+    avatar: 'PN',
+    joinedAt: '2024-04-01T10:00:00Z',
+    department: 'Engineering',
+    title: 'Frontend Engineer',
+    location: 'Bengaluru, IN',
+    managerId: 'user-1',
+    status: 'active',
+    performance: 90,
+    utilization: 92,
+    skills: ['react', 'accessibility', 'performance']
+  },
+  {
+    id: 'user-8',
+    name: 'Daniel Kim',
+    email: 'daniel@company.com',
+    password: 'password123',
+    role: 'member',
+    avatar: 'DK',
+    joinedAt: '2024-05-10T10:00:00Z',
+    department: 'Finance',
+    title: 'Finance Analyst',
+    location: 'Seoul, KR',
+    managerId: 'user-4',
+    status: 'active',
+    performance: 88,
+    utilization: 72,
+    skills: ['forecasting', 'planning', 'reporting']
+  },
+  {
+    id: 'user-9',
+    name: 'Amanda Clark',
+    email: 'amanda@company.com',
+    password: 'password123',
+    role: 'member',
+    avatar: 'AC',
+    joinedAt: '2024-06-15T10:00:00Z',
+    department: 'Engineering',
+    title: 'Platform Engineer',
+    location: 'Berlin, DE',
+    managerId: 'user-1',
+    status: 'active',
+    performance: 95,
+    utilization: 90,
+    skills: ['cloud', 'infrastructure', 'devops']
+  },
+  {
+    id: 'user-10',
+    name: 'Carlos Ruiz',
+    email: 'carlos@company.com',
+    password: 'password123',
+    role: 'member',
+    avatar: 'CR',
+    joinedAt: '2024-07-01T10:00:00Z',
+    department: 'People',
+    title: 'People Partner',
+    location: 'Madrid, ES',
+    managerId: 'user-4',
+    status: 'pending',
+    performance: 86,
+    utilization: 58,
+    skills: ['hiring', 'enablement', 'engagement']
+  },
+  {
+    id: 'user-11',
+    name: 'Sofia Patel',
+    email: 'sofia@company.com',
+    password: 'password123',
+    role: 'member',
+    avatar: 'SP',
+    joinedAt: '2024-08-12T10:00:00Z',
+    department: 'Operations',
+    title: 'Program Manager',
+    location: 'Dubai, AE',
+    managerId: 'user-4',
+    status: 'active',
+    performance: 92,
+    utilization: 84,
+    skills: ['cross-functional delivery', 'risk', 'communications']
+  },
+  {
+    id: 'user-12',
+    name: 'Ethan Brooks',
+    email: 'ethan@company.com',
+    password: 'password123',
+    role: 'member',
+    avatar: 'EB',
+    joinedAt: '2024-09-20T10:00:00Z',
+    department: 'Engineering',
+    title: 'QA Automation Engineer',
+    location: 'Sydney, AU',
+    managerId: 'user-1',
+    status: 'active',
+    performance: 90,
+    utilization: 80,
+    skills: ['automation', 'test strategy', 'quality gates']
   }
 ]
 
@@ -128,11 +286,11 @@ const demoProjects: Project[] = [
   {
     id: 'project-1',
     name: 'E-Commerce Platform',
-    description: 'Building a full-featured online shopping platform with payment integration, inventory management, and user authentication.',
+    description: 'Building a full-featured online shopping platform with payment integration, inventory management, and customer self-service controls.',
     status: 'active',
     createdBy: 'user-1',
-    createdAt: '2024-01-20T10:00:00Z',
-    updatedAt: '2024-04-25T10:00:00Z',
+    createdAt: '2025-01-20T10:00:00Z',
+    updatedAt: '2026-09-09T10:00:00Z',
     color: '#3B82F6'
   },
   {
@@ -141,39 +299,49 @@ const demoProjects: Project[] = [
     description: 'Developing a secure mobile banking application with real-time transactions, account management, and biometric authentication.',
     status: 'active',
     createdBy: 'user-4',
-    createdAt: '2024-02-15T10:00:00Z',
-    updatedAt: '2024-04-20T10:00:00Z',
+    createdAt: '2025-02-15T10:00:00Z',
+    updatedAt: '2026-09-08T10:00:00Z',
     color: '#10B981'
   },
   {
     id: 'project-3',
     name: 'Healthcare Portal',
-    description: 'Patient management system with appointment scheduling, medical records, and telemedicine integration.',
+    description: 'Patient management system with appointment scheduling, medical records, telemedicine integration, and HIPAA-safe workflows.',
     status: 'active',
     createdBy: 'user-1',
-    createdAt: '2024-03-01T10:00:00Z',
-    updatedAt: '2024-04-22T10:00:00Z',
+    createdAt: '2025-03-01T10:00:00Z',
+    updatedAt: '2026-09-06T10:00:00Z',
     color: '#F59E0B'
   },
   {
     id: 'project-4',
-    name: 'CRM System',
-    description: 'Customer relationship management tool with sales pipeline, contact management, and reporting dashboard.',
+    name: 'CRM Intelligence Suite',
+    description: 'Customer relationship management platform with sales pipeline, contact insights, forecasting, and executive dashboards.',
     status: 'completed',
     createdBy: 'user-4',
-    createdAt: '2023-10-01T10:00:00Z',
-    updatedAt: '2024-01-15T10:00:00Z',
+    createdAt: '2024-10-01T10:00:00Z',
+    updatedAt: '2025-12-15T10:00:00Z',
     color: '#8B5CF6'
   },
   {
     id: 'project-5',
-    name: 'Legacy Website Redesign',
-    description: 'Redesigning and modernizing the company legacy website with responsive design and improved UX.',
-    status: 'archived',
-    createdBy: 'user-1',
-    createdAt: '2023-06-01T10:00:00Z',
-    updatedAt: '2023-12-01T10:00:00Z',
+    name: 'Customer Experience Portal',
+    description: 'Modernizing the enterprise customer portal with better onboarding, knowledge base, support workflows, and self-serve analytics.',
+    status: 'active',
+    createdBy: 'user-6',
+    createdAt: '2025-05-02T10:00:00Z',
+    updatedAt: '2026-08-30T10:00:00Z',
     color: '#EF4444'
+  },
+  {
+    id: 'project-6',
+    name: 'AI Operations Console',
+    description: 'Internal operations dashboard for workload forecasting, automated alerts, and decision support for delivery teams.',
+    status: 'active',
+    createdBy: 'user-4',
+    createdAt: '2025-06-15T10:00:00Z',
+    updatedAt: '2026-09-05T10:00:00Z',
+    color: '#14B8A6'
   }
 ]
 
